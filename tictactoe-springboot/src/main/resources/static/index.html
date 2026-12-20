@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tic Tac Toe — Spring Boot</title>
+  <meta name="description" content="Tic tac toe powered by a Spring Boot REST API." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <p class="tagline">new TicTacToe().play();</p>
+      <h1>Tic <span class="x">Tac</span> <span class="o">Toe</span></h1>
+    </header>
+
+    <div class="mode" role="group" aria-label="Game mode">
+      <button data-mode="PVP" class="active">2 Players</button>
+      <button data-mode="CPU">vs Computer</button>
+    </div>
+
+    <section class="scores">
+      <div class="score" id="score-x"><span class="label" id="label-x">Player X</span><span class="value x">0</span></div>
+      <div class="score" id="score-draw"><span class="label">Draws</span><span class="value">0</span></div>
+      <div class="score" id="score-o"><span class="label" id="label-o">Player O</span><span class="value o">0</span></div>
+    </section>
+
+    <section class="board" id="board" aria-label="Board"></section>
+
+    <p class="status" id="status" aria-live="polite">Loading…</p>
+
+    <div class="actions">
+      <button class="btn primary" id="new-round">New round</button>
+      <button class="btn outline" id="reset">Reset scores</button>
+    </div>
+
+    <p class="error" id="error" hidden>Can't reach the server. Is Spring Boot running?</p>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

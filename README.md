@@ -80,4 +80,4 @@ src/test/java/com/tictactoe/
 - Swap the page for Thymeleaf templates
 
 
-https://tic-tac-toe-production-723c0a60.up.railway.app/
+https://tic-tac-toe-production-f9b91032.up.railway.app/
